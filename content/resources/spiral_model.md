@@ -5,6 +5,8 @@ description: This resource is an image which contains the evaluate alternatives 
 file: /courses/16-355j-software-engineering-concepts-fall-2005/2cd55becc4a664b3c1bca97b8694e1b0_spiral_model.gif
 file_size: 11102
 file_type: image/gif
+hide_download: true
+hide_download_original: null
 image_metadata:
   caption: ''
   credit: ''

@@ -5,6 +5,8 @@ description: This resource includes an article on the topic - Comparing Developm
 file: /courses/16-355j-software-engineering-concepts-fall-2005/97448c24c86d03fc59f820887ec5860f_ziegler.pdf
 file_size: 149991
 file_type: application/pdf
+hide_download: true
+hide_download_original: null
 learning_resource_types:
 - Readings
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

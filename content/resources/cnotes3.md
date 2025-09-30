@@ -7,6 +7,8 @@ description: This resource includes the following topics - Requirements Specific
 file: /courses/16-355j-software-engineering-concepts-fall-2005/f5a9c0cbbfc7847208f14e7122ceb77d_cnotes3.pdf
 file_size: 225074
 file_type: application/pdf
+hide_download: true
+hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

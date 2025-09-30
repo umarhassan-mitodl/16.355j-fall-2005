@@ -5,6 +5,8 @@ description: This resource includes the following topics - waterfall model, Evol
 file: /courses/16-355j-software-engineering-concepts-fall-2005/fde8c18b46373e9262961027b620636f_cnotes2.pdf
 file_size: 47775
 file_type: application/pdf
+hide_download: true
+hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

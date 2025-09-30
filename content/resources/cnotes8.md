@@ -6,6 +6,8 @@ description: This resource includes the following topics - Basic Testing Guideli
 file: /courses/16-355j-software-engineering-concepts-fall-2005/e63235a79344dd6698c6aac23285f380_cnotes8.pdf
 file_size: 82028
 file_type: application/pdf
+hide_download: true
+hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

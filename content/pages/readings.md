@@ -185,7 +185,7 @@ Design (cont.)
 {{< tdopen >}}
 
 
-Garlan, David, and Mary Shaw. "{{% resource_link "d578624e-f2d1-40be-86d6-59da7cada749" "An Introduction to Software Architecture" %}}."
+Garlan, David, and Mary Shaw. "[An Introduction to Software Architecture](http://marian.shaw-weil.com/displaypaper.php?PAPER_ID=49)."
 
 Hatton, Les. "Does OO Sync with How We Think?" _IEEE Software_ (May/June 1998): 46-54.
 
@@ -221,7 +221,7 @@ COTS and Reuse
 {{< tdopen >}}
 
 
-Lions, J. L. "{{% resource_link "f3257da9-85a7-4ce3-9f81-cd7f42abbece" "Ariane 5 Accident Report" %}}." July 19, 1996.
+Lions, J. L. "[Ariane 5 Accident Report](http://sunnyday.mit.edu/accidents/Ariane5accidentreport.html)." July 19, 1996.
 
 Kruger, Charles W. "Software Reuse." _ACM Computing Surveys_ 24, no. 2 (June 1992).
 

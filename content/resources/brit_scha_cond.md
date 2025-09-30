@@ -5,6 +5,8 @@ description: 'This resource includes an article on the topic - Testing in NASA H
 file: /courses/16-355j-software-engineering-concepts-fall-2005/f568f347bbe4349841df7c4a1beab6e1_brit_scha_cond.pdf
 file_size: 524100
 file_type: application/pdf
+hide_download: true
+hide_download_original: null
 learning_resource_types:
 - Readings
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

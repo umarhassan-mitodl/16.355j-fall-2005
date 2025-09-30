@@ -5,6 +5,8 @@ description: 'This resource includes an article on the topic - Intent Specificat
 file: /courses/16-355j-software-engineering-concepts-fall-2005/aadb0f82bb1e0c3fbb90ec099866d72f_levesonintent.pdf
 file_size: 1317484
 file_type: application/pdf
+hide_download: true
+hide_download_original: null
 learning_resource_types:
 - Readings
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
