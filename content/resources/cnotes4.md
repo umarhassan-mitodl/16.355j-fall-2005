@@ -5,8 +5,6 @@ description: This resource includes the following topics - Goals, History of sof
 file: /courses/16-355j-software-engineering-concepts-fall-2005/98b70cac8085d893ae06d7bc556a286f_cnotes4.pdf
 file_size: 67055
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

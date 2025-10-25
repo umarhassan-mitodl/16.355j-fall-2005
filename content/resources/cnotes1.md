@@ -5,8 +5,6 @@ description: This resource contains the following topics - Is There a Problem?, 
 file: /courses/16-355j-software-engineering-concepts-fall-2005/c57003754c71b9f43d8eae03b4362cd5_cnotes1.pdf
 file_size: 122420
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

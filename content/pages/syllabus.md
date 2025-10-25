@@ -2,8 +2,6 @@
 content_type: page
 description: Syllabus section incldues objective, required background, readings, assignments,
   class session, and grading information for the course.
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Syllabus

@@ -5,8 +5,6 @@ description: 'This resource includes an article on the topic - Medical Devices: 
 file: /courses/16-355j-software-engineering-concepts-fall-2005/ea2a6010dd3544fda28e104a8cc4f72d_therac.pdf
 file_size: 1993696
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Readings
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

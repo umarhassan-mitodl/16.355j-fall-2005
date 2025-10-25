@@ -6,8 +6,6 @@ description: This resource includes the following topics - Some Decision Factors
 file: /courses/16-355j-software-engineering-concepts-fall-2005/5ab720f0c9da832dd1ce8737ad21131a_cnotes9.pdf
 file_size: 67465
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

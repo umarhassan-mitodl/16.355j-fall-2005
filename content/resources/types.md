@@ -5,8 +5,6 @@ description: This resource includes additional class notes on the topic - Person
 file: /courses/16-355j-software-engineering-concepts-fall-2005/010cb1833a42575504656af6ae14499f_types.pdf
 file_size: 56906
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Readings
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
